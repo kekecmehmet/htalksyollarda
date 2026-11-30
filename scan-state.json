@@ -1,6 +1,6 @@
 {
   "channel": "https://www.youtube.com/@HTalksYoutube/streams",
-  "checkedAt": "2026-11-29",
+  "checkedAt": "2026-11-30",
   "reviewedVideoIds": [
     "j0hVDT5a_No",
     "OnSYvfOJBHk",
@@ -31,11 +31,19 @@
     "cAVdV3LVhsg",
     "rXGy05kVhZw"
   ],
-  "pending": [],
+  "pending": [
+    {
+      "videoId": "krXfJG3Hafs",
+      "title": "Fenerbahçe-Erzurumspor | Maç Sonu Değerlendirmesi",
+      "url": "https://www.youtube.com/watch?v=krXfJG3Hafs",
+      "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
+      "lastAttemptAt": "2026-11-30"
+    }
+  ],
   "lastCheckResult": {
-    "latestVideoId": "rXGy05kVhZw",
-    "newVideos": 0,
-    "pendingVideos": 0,
+    "latestVideoId": "krXfJG3Hafs",
+    "newVideos": 1,
+    "pendingVideos": 1,
     "addedPlates": []
   }
 }
