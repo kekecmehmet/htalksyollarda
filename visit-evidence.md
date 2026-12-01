@@ -75,3 +75,9 @@ Ek kontrol: `https://www.youtube.com/watch?v=kIzTCiE4whM` (Hoffenheim–Beşikta
 
 - Kanalın son yüklenen yayınlarında yeni https://www.youtube.com/watch?v=krXfJG3Hafs (Fenerbahçe–Erzurumspor | Maç Sonu Değerlendirmesi) bulundu. Altyazı ilk denemede ve sayfa başlığı yüklendikten sonraki ikinci denemede alınamadı. Yayın incelenmiş sayılmadı; sonraki kontrol için bekleyenlere eklendi.
 - Doğrulanmış yeni gezi olmadığından harita beş şehir olarak korundu.
+
+## 1 Aralık 2026 otomatik kontrolü
+
+- Kanalın son yüklenen yayınlarında iki yeni yayın bulundu: https://www.youtube.com/watch?v=yBeJ-0towSA (Beşiktaş–Galatasaray | Maç Önü Değerlendirmesi) ve https://www.youtube.com/watch?v=dlRJonw5zP0 (Beşiktaş–Galatasaray | Maç Sonu Değerlendirmesi). Her iki yayının sayfası yüklendi; ilk ve tekrar altyazı denemelerinde altyazı alınamadı. İncelenmiş sayılmadılar, bekleyenlere eklendiler.
+- Önceden bekleyen https://www.youtube.com/watch?v=krXfJG3Hafs (Fenerbahçe–Erzurumspor) için de sayfa yüklendikten sonra iki deneme sonuç vermedi; bekleyen kaydı korundu. Bu durum gezi olmadığı sonucu olarak değerlendirilmedi.
+- Üç yayın sonraki kontrolde yeniden denenecek. Doğrulanmış yeni gezi olmadığından harita beş şehir olarak korundu.
