@@ -1,6 +1,6 @@
 {
   "channel": "https://www.youtube.com/@HTalksYoutube/streams",
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-02",
   "reviewedVideoIds": [
     "j0hVDT5a_No",
     "OnSYvfOJBHk",
@@ -29,7 +29,8 @@
     "NyidFIiIJOQ",
     "u8GvoAdInPg",
     "cAVdV3LVhsg",
-    "rXGy05kVhZw"
+    "rXGy05kVhZw",
+    "yBeJ-0towSA"
   ],
   "pending": [
     {
@@ -37,27 +38,20 @@
       "title": "Fenerbahçe-Erzurumspor | Maç Sonu Değerlendirmesi",
       "url": "https://www.youtube.com/watch?v=krXfJG3Hafs",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-01"
-    },
-    {
-      "videoId": "yBeJ-0towSA",
-      "title": "Beşiktaş-Galatasaray | Maç Önü Değerlendirmesi",
-      "url": "https://www.youtube.com/watch?v=yBeJ-0towSA",
-      "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-01"
+      "lastAttemptAt": "2026-12-02"
     },
     {
       "videoId": "dlRJonw5zP0",
       "title": "Beşiktaş-Galatasaray | Maç Sonu Değerlendirmesi",
       "url": "https://www.youtube.com/watch?v=dlRJonw5zP0",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-01"
+      "lastAttemptAt": "2026-12-02"
     }
   ],
   "lastCheckResult": {
     "latestVideoId": "dlRJonw5zP0",
-    "newVideos": 2,
-    "pendingVideos": 3,
+    "newVideos": 0,
+    "pendingVideos": 2,
     "addedPlates": []
   }
 }

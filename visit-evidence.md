@@ -81,3 +81,9 @@ Ek kontrol: `https://www.youtube.com/watch?v=kIzTCiE4whM` (Hoffenheim–Beşikta
 - Kanalın son yüklenen yayınlarında iki yeni yayın bulundu: https://www.youtube.com/watch?v=yBeJ-0towSA (Beşiktaş–Galatasaray | Maç Önü Değerlendirmesi) ve https://www.youtube.com/watch?v=dlRJonw5zP0 (Beşiktaş–Galatasaray | Maç Sonu Değerlendirmesi). Her iki yayının sayfası yüklendi; ilk ve tekrar altyazı denemelerinde altyazı alınamadı. İncelenmiş sayılmadılar, bekleyenlere eklendiler.
 - Önceden bekleyen https://www.youtube.com/watch?v=krXfJG3Hafs (Fenerbahçe–Erzurumspor) için de sayfa yüklendikten sonra iki deneme sonuç vermedi; bekleyen kaydı korundu. Bu durum gezi olmadığı sonucu olarak değerlendirilmedi.
 - Üç yayın sonraki kontrolde yeniden denenecek. Doğrulanmış yeni gezi olmadığından harita beş şehir olarak korundu.
+
+## 2 Aralık 2026 otomatik kontrolü
+
+- Kanalın son yüklenen yayınlarında yeni yayın bulunmadı. Bekleyen https://www.youtube.com/watch?v=yBeJ-0towSA (Beşiktaş–Galatasaray | Maç Önü Değerlendirmesi) yayınının Türkçe otomatik altyazısı alındı ve incelendi. Yeni sanal şehir gezisi doğrulanmadı. 9:22 civarındaki gezinme sözü evdeki kediyle, 35:14 civarındaki sokakta gezme sözü hafta boyunca maç sonucuna duyulan güvenle ilgili. Yayın kadrolar, futbol sohbeti ve 1:19:52 sonrası skor tahminleriyle tamamlanıyor; cadde/mahalle üzerinde devam eden bir sanal gezi bulunmadı. Kayıt bekleyenlerden çıkarıldı.
+- https://www.youtube.com/watch?v=krXfJG3Hafs ve https://www.youtube.com/watch?v=dlRJonw5zP0 için sayfalar yüklendikten sonra ilk ve tekrar denemelerinde altyazı alınamadı. İki yayın incelenmiş sayılmadan bekleyenlerde korundu. İlk sayfa açılışındaki zaman aşımının ardından sayfa başarıyla yüklendi.
+- Harita beş şehir olarak korundu.
