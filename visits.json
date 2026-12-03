@@ -39,6 +39,14 @@
       "color": "#720c24",
       "videoUrl": "https://www.youtube.com/watch?v=6GaktqZRLEc",
       "visitOrder": 5
+    },
+    {
+      "plate": "25",
+      "team": "Erzurumspor FK",
+      "logo": "assets/erzurumspor.png",
+      "color": "#0085bd",
+      "videoUrl": "https://www.youtube.com/watch?v=krXfJG3Hafs",
+      "visitOrder": 6
     }
   ]
 }
