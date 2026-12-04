@@ -95,3 +95,8 @@ Ek kontrol: `https://www.youtube.com/watch?v=kIzTCiE4whM` (Hoffenheim–Beşikta
 - Adana/Dinar önerileri uygulanmış gezi değil; 1:49:54 Kars gelecekte gezilmek üzere konuşuluyor. 1:53 sonrası kişisel geçmiş seyahat haritasında işaretlenen diğer şehirler bu yayında sanal olarak gezilmedi; eklenmedi.
 - Logo kulübün resmî sayfasından alındı: https://erzurumsporfk.org/kurumsal-logo/ ; dosya: https://erzurumsporfk.org/wp-content/uploads/2025/08/erzurumsporfklogo.png . PNG alfa kanalı içeriyor; kulüp mavisi zemin kullanıldı.
 - https://www.youtube.com/watch?v=dlRJonw5zP0 sayfası yüklendikten sonra iki altyazı denemesi sonuç vermedi; incelenmiş sayılmadan sonraki kontrol için bekletildi.
+
+## 4 Aralık 2026 otomatik kontrolü
+
+- Kanalın Canlı / Son yüklenenler listesinde yeni yayın bulunmadı. Bekleyen https://www.youtube.com/watch?v=dlRJonw5zP0 (Beşiktaş–Galatasaray | Maç Sonu Değerlendirmesi) sayfası ilk açılış zaman aşımının ardından başarıyla yüklendi. Yüklenen sayfada iki altyazı denemesi de sonuç vermedi.
+- Yayın incelenmiş sayılmadı; sonraki kontrol için bekleyenlerde tutuldu. Doğrulanmış yeni gezi olmadığından harita altı şehir olarak korundu.
