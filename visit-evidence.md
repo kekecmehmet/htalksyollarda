@@ -100,3 +100,9 @@ Ek kontrol: `https://www.youtube.com/watch?v=kIzTCiE4whM` (Hoffenheim–Beşikta
 
 - Kanalın Canlı / Son yüklenenler listesinde yeni yayın bulunmadı. Bekleyen https://www.youtube.com/watch?v=dlRJonw5zP0 (Beşiktaş–Galatasaray | Maç Sonu Değerlendirmesi) sayfası ilk açılış zaman aşımının ardından başarıyla yüklendi. Yüklenen sayfada iki altyazı denemesi de sonuç vermedi.
 - Yayın incelenmiş sayılmadı; sonraki kontrol için bekleyenlerde tutuldu. Doğrulanmış yeni gezi olmadığından harita altı şehir olarak korundu.
+
+## 5 Aralık 2026 otomatik kontrolü
+
+- Kanalın Canlı / Son yüklenenler listesinde yeni https://www.youtube.com/watch?v=XVnnqMA7iio (Galatasaray–Ç. Rizespor | Maç Sonu Değerlendirmesi) yayını bulundu. Sayfa başlığı yüklendikten sonra ilk ve tekrar altyazı denemeleri sonuç vermedi; yayın incelenmiş sayılmadan bekleyenlere eklendi.
+- Önceden bekleyen https://www.youtube.com/watch?v=dlRJonw5zP0 (Beşiktaş–Galatasaray | Maç Sonu Değerlendirmesi) için de yüklenen sayfada iki altyazı denemesi sonuç vermedi. Kayıt sonraki kontrol için korundu.
+- İki yayın altyazı bekliyor. Doğrulanmış yeni gezi olmadığından harita altı şehir olarak korundu.
