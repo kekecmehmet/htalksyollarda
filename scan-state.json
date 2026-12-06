@@ -1,6 +1,6 @@
 {
   "channel": "https://www.youtube.com/@HTalksYoutube/streams",
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-06",
   "reviewedVideoIds": [
     "j0hVDT5a_No",
     "OnSYvfOJBHk",
@@ -39,20 +39,27 @@
       "title": "Beşiktaş-Galatasaray | Maç Sonu Değerlendirmesi",
       "url": "https://www.youtube.com/watch?v=dlRJonw5zP0",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-05"
+      "lastAttemptAt": "2026-12-06"
     },
     {
       "videoId": "XVnnqMA7iio",
       "title": "Galatasaray-Ç.Rizespor | Maç Sonu Değerlendirmesi",
       "url": "https://www.youtube.com/watch?v=XVnnqMA7iio",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-05"
+      "lastAttemptAt": "2026-12-06"
+    },
+    {
+      "videoId": "S1MzEcMYaRU",
+      "title": "Başakşehir-Fenerbahçe | Maç Sonu Değerlendirmesi",
+      "url": "https://www.youtube.com/watch?v=S1MzEcMYaRU",
+      "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
+      "lastAttemptAt": "2026-12-06"
     }
   ],
   "lastCheckResult": {
-    "latestVideoId": "XVnnqMA7iio",
+    "latestVideoId": "S1MzEcMYaRU",
     "newVideos": 1,
-    "pendingVideos": 2,
+    "pendingVideos": 3,
     "addedPlates": []
   }
 }
