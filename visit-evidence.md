@@ -112,3 +112,9 @@ Ek kontrol: `https://www.youtube.com/watch?v=kIzTCiE4whM` (Hoffenheim–Beşikta
 - Kanalın Canlı / Son yüklenenler listesinde yeni https://www.youtube.com/watch?v=S1MzEcMYaRU (Başakşehir–Fenerbahçe | Maç Sonu Değerlendirmesi) yayını bulundu. Sayfa başlığı yüklendikten sonra ilk ve tekrar altyazı denemeleri sonuç vermedi; yayın incelenmiş sayılmadan bekleyenlere eklendi.
 - Önceden bekleyen https://www.youtube.com/watch?v=dlRJonw5zP0 ve https://www.youtube.com/watch?v=XVnnqMA7iio için de yüklenen sayfalarda iki ayrı altyazı denemesi sonuç vermedi. Her iki kayıt sonraki kontrol için korundu; bu durum gezi olmadığı sonucu olarak değerlendirilmedi.
 - Üç yayın altyazı bekliyor. Doğrulanmış yeni gezi olmadığından harita altı şehir olarak korundu.
+
+## 7 Aralık 2026 otomatik kontrolü
+
+- Kanalın Canlı / Son yüklenenler listesinde yeni https://www.youtube.com/watch?v=Mx5ifrt9WSE (Beşiktaş–Samsunspor | Maç Sonu Değerlendirmesi | EURO 2028 Kura Çekimi) yayını bulundu. Sayfa başlığı yüklendikten sonra ilk ve tekrar altyazı denemeleri sonuç vermedi; incelenmiş sayılmadan bekleyenlere eklendi.
+- Önceden bekleyen https://www.youtube.com/watch?v=dlRJonw5zP0 , https://www.youtube.com/watch?v=XVnnqMA7iio ve https://www.youtube.com/watch?v=S1MzEcMYaRU için de yüklenen sayfalarda ikişer altyazı denemesi sonuç vermedi. Kayıtlar sonraki kontrol için korundu; altyazı yokluğu gezi olmadığı sonucu olarak değerlendirilmedi.
+- Dört yayın altyazı bekliyor. Doğrulanmış yeni gezi olmadığından harita altı şehir olarak korundu.
