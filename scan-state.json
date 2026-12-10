@@ -1,6 +1,6 @@
 {
   "channel": "https://www.youtube.com/@HTalksYoutube/streams",
-  "checkedAt": "2026-12-09",
+  "checkedAt": "2026-12-10",
   "reviewedVideoIds": [
     "j0hVDT5a_No",
     "OnSYvfOJBHk",
@@ -39,41 +39,48 @@
       "title": "Beşiktaş-Galatasaray | Maç Sonu Değerlendirmesi",
       "url": "https://www.youtube.com/watch?v=dlRJonw5zP0",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-09"
+      "lastAttemptAt": "2026-12-10"
     },
     {
       "videoId": "XVnnqMA7iio",
       "title": "Galatasaray-Ç.Rizespor | Maç Sonu Değerlendirmesi",
       "url": "https://www.youtube.com/watch?v=XVnnqMA7iio",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-09"
+      "lastAttemptAt": "2026-12-10"
     },
     {
       "videoId": "S1MzEcMYaRU",
       "title": "Başakşehir-Fenerbahçe | Maç Sonu Değerlendirmesi",
       "url": "https://www.youtube.com/watch?v=S1MzEcMYaRU",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-09"
+      "lastAttemptAt": "2026-12-10"
     },
     {
       "videoId": "Mx5ifrt9WSE",
       "title": "Beşiktaş-Samsunspor | Maç Sonu Değerlendirmesi | EURO 2028 Kura Çekimi",
       "url": "https://www.youtube.com/watch?v=Mx5ifrt9WSE",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-09"
+      "lastAttemptAt": "2026-12-10"
     },
     {
       "videoId": "BgdVhNGLnCw",
       "title": "AEK-Galatasaray | Maç Sonu Değerlendirmesi",
       "url": "https://www.youtube.com/watch?v=BgdVhNGLnCw",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-09"
+      "lastAttemptAt": "2026-12-10"
+    },
+    {
+      "videoId": "7XgLW4Trm38",
+      "title": "LASK-Fenerbahçe | Maç Sonu Değerlendirmesi",
+      "url": "https://www.youtube.com/watch?v=7XgLW4Trm38",
+      "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
+      "lastAttemptAt": "2026-12-10"
     }
   ],
   "lastCheckResult": {
-    "latestVideoId": "BgdVhNGLnCw",
+    "latestVideoId": "7XgLW4Trm38",
     "newVideos": 1,
-    "pendingVideos": 5,
+    "pendingVideos": 6,
     "addedPlates": []
   }
 }

@@ -129,3 +129,9 @@ Ek kontrol: `https://www.youtube.com/watch?v=kIzTCiE4whM` (Hoffenheim–Beşikta
 - Kanalın Canlı / Son yüklenenler listesinde yeni https://www.youtube.com/watch?v=BgdVhNGLnCw (AEK–Galatasaray | Maç Sonu Değerlendirmesi) yayını bulundu. Sayfa başlığı yüklendikten sonra ilk ve tekrar altyazı denemeleri sonuç vermedi; yayın incelenmiş sayılmadan bekleyenlere eklendi.
 - Önceden bekleyen https://www.youtube.com/watch?v=dlRJonw5zP0 , https://www.youtube.com/watch?v=XVnnqMA7iio , https://www.youtube.com/watch?v=S1MzEcMYaRU ve https://www.youtube.com/watch?v=Mx5ifrt9WSE için de yüklenen sayfalarda ikişer altyazı denemesi sonuç vermedi. Kayıtlar sonraki kontrol için korundu; altyazı yokluğu gezi olmadığı sonucu olarak değerlendirilmedi.
 - Beş yayın altyazı bekliyor. Doğrulanmış yeni gezi olmadığından harita altı şehir olarak korundu.
+
+## 10 Aralık 2026 otomatik kontrolü
+
+- Kanalın Canlı / Son yüklenenler listesinde yeni https://www.youtube.com/watch?v=7XgLW4Trm38 (LASK–Fenerbahçe | Maç Sonu Değerlendirmesi) yayını bulundu. Sayfa başlığı yüklendikten sonra ilk ve tekrar altyazı denemeleri sonuç vermedi; incelenmiş sayılmadan bekleyenlere eklendi.
+- Önceden bekleyen https://www.youtube.com/watch?v=dlRJonw5zP0 , https://www.youtube.com/watch?v=XVnnqMA7iio , https://www.youtube.com/watch?v=S1MzEcMYaRU , https://www.youtube.com/watch?v=Mx5ifrt9WSE ve https://www.youtube.com/watch?v=BgdVhNGLnCw için de yüklenen sayfalarda ikişer altyazı denemesi sonuç vermedi. Kayıtlar sonraki kontrol için korundu; altyazı yokluğu gezi olmadığı sonucu olarak değerlendirilmedi.
+- Altı yayın altyazı bekliyor. Doğrulanmış yeni gezi olmadığından harita altı şehir olarak korundu.
