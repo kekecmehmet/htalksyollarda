@@ -135,3 +135,10 @@ Ek kontrol: `https://www.youtube.com/watch?v=kIzTCiE4whM` (Hoffenheim–Beşikta
 - Kanalın Canlı / Son yüklenenler listesinde yeni https://www.youtube.com/watch?v=7XgLW4Trm38 (LASK–Fenerbahçe | Maç Sonu Değerlendirmesi) yayını bulundu. Sayfa başlığı yüklendikten sonra ilk ve tekrar altyazı denemeleri sonuç vermedi; incelenmiş sayılmadan bekleyenlere eklendi.
 - Önceden bekleyen https://www.youtube.com/watch?v=dlRJonw5zP0 , https://www.youtube.com/watch?v=XVnnqMA7iio , https://www.youtube.com/watch?v=S1MzEcMYaRU , https://www.youtube.com/watch?v=Mx5ifrt9WSE ve https://www.youtube.com/watch?v=BgdVhNGLnCw için de yüklenen sayfalarda ikişer altyazı denemesi sonuç vermedi. Kayıtlar sonraki kontrol için korundu; altyazı yokluğu gezi olmadığı sonucu olarak değerlendirilmedi.
 - Altı yayın altyazı bekliyor. Doğrulanmış yeni gezi olmadığından harita altı şehir olarak korundu.
+
+## 11 Aralık 2026 otomatik kontrolü
+
+- Bekleyen https://www.youtube.com/watch?v=XVnnqMA7iio (Galatasaray–Ç. Rizespor) yayınının altyazısı alındı ve gezi ifadeleri bağlamlarıyla incelendi. Yeni sanal şehir gezisi bulunmadı. 17:00 civarındaki gezinme sözü evdeki kediye ilişkin; şehir/takım adları futbol değerlendirmesinde geçiyor. Yayının sonu da derbi golleri ve kedi sohbetiyle, 2:11:03 sonrası kapanışla tamamlanıyor. Kayıt bekleyenlerden çıkarıldı.
+- Kanalın Canlı / Son yüklenenler listesinde yeni https://www.youtube.com/watch?v=QcKFjpXIh-c (Bayer Leverkusen–Beşiktaş) yayını bulundu. Yüklenen sayfada ilk ve tekrar altyazı denemeleri sonuç vermedi; incelenmiş sayılmadan bekleyenlere eklendi.
+- Önceden bekleyen dlRJonw5zP0, S1MzEcMYaRU, Mx5ifrt9WSE, BgdVhNGLnCw ve 7XgLW4Trm38 yayınlarının her birinde sayfa başlığı yüklendikten sonra iki altyazı denemesi sonuç vermedi; kayıtlar sonraki kontrol için korundu. Altyazı yokluğu gezi olmadığı sonucu olarak değerlendirilmedi.
+- Altı yayın altyazı bekliyor. Harita altı şehir olarak korundu.
