@@ -1,6 +1,6 @@
 {
   "channel": "https://www.youtube.com/@HTalksYoutube/streams",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-12",
   "reviewedVideoIds": [
     "j0hVDT5a_No",
     "OnSYvfOJBHk",
@@ -32,7 +32,9 @@
     "rXGy05kVhZw",
     "yBeJ-0towSA",
     "krXfJG3Hafs",
-    "XVnnqMA7iio"
+    "XVnnqMA7iio",
+    "BgdVhNGLnCw",
+    "7XgLW4Trm38"
   ],
   "pending": [
     {
@@ -40,48 +42,34 @@
       "title": "Beşiktaş-Galatasaray | Maç Sonu Değerlendirmesi",
       "url": "https://www.youtube.com/watch?v=dlRJonw5zP0",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-11"
+      "lastAttemptAt": "2026-12-12"
     },
     {
       "videoId": "S1MzEcMYaRU",
       "title": "Başakşehir-Fenerbahçe | Maç Sonu Değerlendirmesi",
       "url": "https://www.youtube.com/watch?v=S1MzEcMYaRU",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-11"
+      "lastAttemptAt": "2026-12-12"
     },
     {
       "videoId": "Mx5ifrt9WSE",
       "title": "Beşiktaş-Samsunspor | Maç Sonu Değerlendirmesi | EURO 2028 Kura Çekimi",
       "url": "https://www.youtube.com/watch?v=Mx5ifrt9WSE",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-11"
-    },
-    {
-      "videoId": "BgdVhNGLnCw",
-      "title": "AEK-Galatasaray | Maç Sonu Değerlendirmesi",
-      "url": "https://www.youtube.com/watch?v=BgdVhNGLnCw",
-      "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-11"
-    },
-    {
-      "videoId": "7XgLW4Trm38",
-      "title": "LASK-Fenerbahçe | Maç Sonu Değerlendirmesi",
-      "url": "https://www.youtube.com/watch?v=7XgLW4Trm38",
-      "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-11"
+      "lastAttemptAt": "2026-12-12"
     },
     {
       "videoId": "QcKFjpXIh-c",
       "title": "Bayer Leverkusen-Beşiktaş | Maç Sonu Değerlendirmesi",
       "url": "https://www.youtube.com/watch?v=QcKFjpXIh-c",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-11"
+      "lastAttemptAt": "2026-12-12"
     }
   ],
   "lastCheckResult": {
     "latestVideoId": "QcKFjpXIh-c",
-    "newVideos": 1,
-    "pendingVideos": 6,
+    "newVideos": 0,
+    "pendingVideos": 4,
     "addedPlates": []
   }
 }

@@ -142,3 +142,11 @@ Ek kontrol: `https://www.youtube.com/watch?v=kIzTCiE4whM` (Hoffenheim–Beşikta
 - Kanalın Canlı / Son yüklenenler listesinde yeni https://www.youtube.com/watch?v=QcKFjpXIh-c (Bayer Leverkusen–Beşiktaş) yayını bulundu. Yüklenen sayfada ilk ve tekrar altyazı denemeleri sonuç vermedi; incelenmiş sayılmadan bekleyenlere eklendi.
 - Önceden bekleyen dlRJonw5zP0, S1MzEcMYaRU, Mx5ifrt9WSE, BgdVhNGLnCw ve 7XgLW4Trm38 yayınlarının her birinde sayfa başlığı yüklendikten sonra iki altyazı denemesi sonuç vermedi; kayıtlar sonraki kontrol için korundu. Altyazı yokluğu gezi olmadığı sonucu olarak değerlendirilmedi.
 - Altı yayın altyazı bekliyor. Harita altı şehir olarak korundu.
+
+## 12 Aralık 2026 otomatik kontrolü
+
+- Kanalın Canlı / Son yüklenenler listesinde yeni yayın bulunmadı.
+- Bekleyen https://www.youtube.com/watch?v=BgdVhNGLnCw (AEK–Galatasaray) yayınının altyazısı alındı ve gezi ifadeleri bağlamlarıyla incelendi. 1:19:38–1:22:37 arasında Adana'daki geçmiş yemek deneyimi, Kağıthane/İstanbul ve yemek fiyatları konuşuluyor; sokak sözü fiyat karşılaştırmasının parçası. 1:30:48–1:31:08 İstanbul/Konstantinopol konuşması futbol bağlamında. Yayın 2:08–2:10:20 arasında kadro oyunu ve kapanışla bitiyor. Devam eden sanal şehir gezisi bulunmadı; kayıt bekleyenlerden çıkarıldı.
+- Bekleyen https://www.youtube.com/watch?v=7XgLW4Trm38 (LASK–Fenerbahçe) yayınının altyazısı alındı ve gezi ifadeleri bağlamlarıyla incelendi. Başakşehir ve diğer şehir/takım adları maç değerlendirmesinde geçiyor; 39:25 civarındaki gezinme ifadesi futbol benzetmesi. 52:53–54:20 arasında site ve Google Play konuşması futbol simülasyonu hakkında, şehir haritası değil. Yayın 1:47–1:48:40 arasında sağlık sohbeti ve sonraki maç yayını duyurusuyla bitiyor. Sanal şehir gezisi bulunmadı; kayıt bekleyenlerden çıkarıldı.
+- dlRJonw5zP0, S1MzEcMYaRU, Mx5ifrt9WSE ve QcKFjpXIh-c yayınlarının her birinde sayfa başlığı yüklendikten sonra ilk ve tekrar altyazı denemeleri sonuç vermedi. Dört yayın incelenmiş sayılmadan sonraki kontrol için bekleyenlerde korundu; altyazı yokluğu gezi olmadığı sonucu olarak değerlendirilmedi.
+- Doğrulanmış yeni gezi bulunmadığından harita altı şehir olarak korundu.
