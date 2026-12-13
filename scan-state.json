@@ -1,6 +1,6 @@
 {
   "channel": "https://www.youtube.com/@HTalksYoutube/streams",
-  "checkedAt": "2026-12-12",
+  "checkedAt": "2026-12-13",
   "reviewedVideoIds": [
     "j0hVDT5a_No",
     "OnSYvfOJBHk",
@@ -42,34 +42,41 @@
       "title": "Beşiktaş-Galatasaray | Maç Sonu Değerlendirmesi",
       "url": "https://www.youtube.com/watch?v=dlRJonw5zP0",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-12"
+      "lastAttemptAt": "2026-12-13"
     },
     {
       "videoId": "S1MzEcMYaRU",
       "title": "Başakşehir-Fenerbahçe | Maç Sonu Değerlendirmesi",
       "url": "https://www.youtube.com/watch?v=S1MzEcMYaRU",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-12"
+      "lastAttemptAt": "2026-12-13"
     },
     {
       "videoId": "Mx5ifrt9WSE",
       "title": "Beşiktaş-Samsunspor | Maç Sonu Değerlendirmesi | EURO 2028 Kura Çekimi",
       "url": "https://www.youtube.com/watch?v=Mx5ifrt9WSE",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-12"
+      "lastAttemptAt": "2026-12-13"
     },
     {
       "videoId": "QcKFjpXIh-c",
       "title": "Bayer Leverkusen-Beşiktaş | Maç Sonu Değerlendirmesi",
       "url": "https://www.youtube.com/watch?v=QcKFjpXIh-c",
       "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-12"
+      "lastAttemptAt": "2026-12-13"
+    },
+    {
+      "videoId": "z8dj7jvsjww",
+      "title": "Eyüpspor-Galatasaray | Maç Sonu Değerlendirmesi",
+      "url": "https://www.youtube.com/watch?v=z8dj7jvsjww",
+      "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
+      "lastAttemptAt": "2026-12-13"
     }
   ],
   "lastCheckResult": {
-    "latestVideoId": "QcKFjpXIh-c",
-    "newVideos": 0,
-    "pendingVideos": 4,
+    "latestVideoId": "z8dj7jvsjww",
+    "newVideos": 1,
+    "pendingVideos": 5,
     "addedPlates": []
   }
 }

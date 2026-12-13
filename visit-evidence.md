@@ -150,3 +150,9 @@ Ek kontrol: `https://www.youtube.com/watch?v=kIzTCiE4whM` (Hoffenheim–Beşikta
 - Bekleyen https://www.youtube.com/watch?v=7XgLW4Trm38 (LASK–Fenerbahçe) yayınının altyazısı alındı ve gezi ifadeleri bağlamlarıyla incelendi. Başakşehir ve diğer şehir/takım adları maç değerlendirmesinde geçiyor; 39:25 civarındaki gezinme ifadesi futbol benzetmesi. 52:53–54:20 arasında site ve Google Play konuşması futbol simülasyonu hakkında, şehir haritası değil. Yayın 1:47–1:48:40 arasında sağlık sohbeti ve sonraki maç yayını duyurusuyla bitiyor. Sanal şehir gezisi bulunmadı; kayıt bekleyenlerden çıkarıldı.
 - dlRJonw5zP0, S1MzEcMYaRU, Mx5ifrt9WSE ve QcKFjpXIh-c yayınlarının her birinde sayfa başlığı yüklendikten sonra ilk ve tekrar altyazı denemeleri sonuç vermedi. Dört yayın incelenmiş sayılmadan sonraki kontrol için bekleyenlerde korundu; altyazı yokluğu gezi olmadığı sonucu olarak değerlendirilmedi.
 - Doğrulanmış yeni gezi bulunmadığından harita altı şehir olarak korundu.
+
+## 13 Aralık 2026 otomatik kontrolü
+
+- Kanalın Canlı / Son yüklenenler listesinde yeni https://www.youtube.com/watch?v=z8dj7jvsjww (Eyüpspor–Galatasaray | Maç Sonu Değerlendirmesi) yayını bulundu. Sayfa başlığı yüklendikten sonra ilk ve tekrar altyazı denemeleri sonuç vermedi; incelenmiş sayılmadan bekleyenlere eklendi.
+- Önceden bekleyen dlRJonw5zP0, S1MzEcMYaRU, Mx5ifrt9WSE ve QcKFjpXIh-c yayınlarının her birinde de yüklenen sayfada iki altyazı denemesi sonuç vermedi. Kayıtlar sonraki kontrol için korundu; altyazı yokluğu gezi olmadığı sonucu olarak değerlendirilmedi.
+- Beş yayın altyazı bekliyor. Doğrulanmış yeni gezi olmadığından harita altı şehir olarak korundu.
