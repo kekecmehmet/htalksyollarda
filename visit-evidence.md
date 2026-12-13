@@ -156,3 +156,13 @@ Ek kontrol: `https://www.youtube.com/watch?v=kIzTCiE4whM` (Hoffenheim–Beşikta
 - Kanalın Canlı / Son yüklenenler listesinde yeni https://www.youtube.com/watch?v=z8dj7jvsjww (Eyüpspor–Galatasaray | Maç Sonu Değerlendirmesi) yayını bulundu. Sayfa başlığı yüklendikten sonra ilk ve tekrar altyazı denemeleri sonuç vermedi; incelenmiş sayılmadan bekleyenlere eklendi.
 - Önceden bekleyen dlRJonw5zP0, S1MzEcMYaRU, Mx5ifrt9WSE ve QcKFjpXIh-c yayınlarının her birinde de yüklenen sayfada iki altyazı denemesi sonuç vermedi. Kayıtlar sonraki kontrol için korundu; altyazı yokluğu gezi olmadığı sonucu olarak değerlendirilmedi.
 - Beş yayın altyazı bekliyor. Doğrulanmış yeni gezi olmadığından harita altı şehir olarak korundu.
+
+## 13 Aralık 2026 ikinci kontrolü
+
+YouTube’un konuşma metni panelinden beş yayının da kapanışına kadar ulaşıldı. Ardışık satır başlangıçları arasında en fazla 22 saniye vardı. Beş kayıt incelendi, bekleyen yayın kalmadı.
+
+- Beşiktaş–Galatasaray (`dlRJonw5zP0`, son satır 2:22:24). 2:00:32’de İstanbul’daki dönerciler ve kişisel restoran listesi konuşuluyor.
+- Başakşehir–Fenerbahçe (`S1MzEcMYaRU`, 2:12:17). 55:49’da oyuncunun sahadaki hareketi, 1:34:55’te FIFA Street geçiyor.
+- Beşiktaş–Samsunspor (`Mx5ifrt9WSE`, 2:50:40). 2:35:17’de Fransa sokaklarında NFL izleyen birinden bahsediliyor.
+- Leverkusen–Beşiktaş (`QcKFjpXIh-c`, 1:56:37). 1:12:54’te seçim haritası benzetmesi, 1:27:02’de lakap sohbeti var.
+- Eyüpspor–Galatasaray (`z8dj7jvsjww`, 2:44:47). 2:08:01–2:09:13 restoran haritasıyla ilgili. 2:42:20’de Kayseri anılınca yeni gezi öneriliyor. 2:42:53’te futbol sohbetine dönülüyor. Kapanışa kadar sanal gezi başlamıyor.

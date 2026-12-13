@@ -34,49 +34,18 @@
     "krXfJG3Hafs",
     "XVnnqMA7iio",
     "BgdVhNGLnCw",
-    "7XgLW4Trm38"
+    "7XgLW4Trm38",
+    "dlRJonw5zP0",
+    "S1MzEcMYaRU",
+    "Mx5ifrt9WSE",
+    "QcKFjpXIh-c",
+    "z8dj7jvsjww"
   ],
-  "pending": [
-    {
-      "videoId": "dlRJonw5zP0",
-      "title": "Beşiktaş-Galatasaray | Maç Sonu Değerlendirmesi",
-      "url": "https://www.youtube.com/watch?v=dlRJonw5zP0",
-      "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-13"
-    },
-    {
-      "videoId": "S1MzEcMYaRU",
-      "title": "Başakşehir-Fenerbahçe | Maç Sonu Değerlendirmesi",
-      "url": "https://www.youtube.com/watch?v=S1MzEcMYaRU",
-      "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-13"
-    },
-    {
-      "videoId": "Mx5ifrt9WSE",
-      "title": "Beşiktaş-Samsunspor | Maç Sonu Değerlendirmesi | EURO 2028 Kura Çekimi",
-      "url": "https://www.youtube.com/watch?v=Mx5ifrt9WSE",
-      "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-13"
-    },
-    {
-      "videoId": "QcKFjpXIh-c",
-      "title": "Bayer Leverkusen-Beşiktaş | Maç Sonu Değerlendirmesi",
-      "url": "https://www.youtube.com/watch?v=QcKFjpXIh-c",
-      "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-13"
-    },
-    {
-      "videoId": "z8dj7jvsjww",
-      "title": "Eyüpspor-Galatasaray | Maç Sonu Değerlendirmesi",
-      "url": "https://www.youtube.com/watch?v=z8dj7jvsjww",
-      "reason": "Altyazı sayfa yüklendikten sonraki tekrar denemesinde de alınamadı; sonraki kontrolde yeniden denenecek.",
-      "lastAttemptAt": "2026-12-13"
-    }
-  ],
+  "pending": [],
   "lastCheckResult": {
     "latestVideoId": "z8dj7jvsjww",
     "newVideos": 1,
-    "pendingVideos": 5,
+    "pendingVideos": 0,
     "addedPlates": []
   }
 }
