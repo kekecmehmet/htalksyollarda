@@ -166,3 +166,7 @@ YouTube’un konuşma metni panelinden beş yayının da kapanışına kadar ula
 - Beşiktaş–Samsunspor (`Mx5ifrt9WSE`, 2:50:40). 2:35:17’de Fransa sokaklarında NFL izleyen birinden bahsediliyor.
 - Leverkusen–Beşiktaş (`QcKFjpXIh-c`, 1:56:37). 1:12:54’te seçim haritası benzetmesi, 1:27:02’de lakap sohbeti var.
 - Eyüpspor–Galatasaray (`z8dj7jvsjww`, 2:44:47). 2:08:01–2:09:13 restoran haritasıyla ilgili. 2:42:20’de Kayseri anılınca yeni gezi öneriliyor. 2:42:53’te futbol sohbetine dönülüyor. Kapanışa kadar sanal gezi başlamıyor.
+
+## 14 Aralık 2026 otomatik kontrolü
+
+Fenerbahçe–Trabzonspor maç önü (`LZTuYqhN_Og`) ve maç sonu (`X6Ujx7yd-Zg`) yayınları yeni. Her ikisinde Türkçe altyazı listelendi ancak altyazı bağlantıları boş yanıt verdi. YouTube konuşma metni isteği HTTP 400 döndürdü. Bağlı tarayıcı bulunmadığından panel açılamadı. İki yayın da bağlam incelemesi için bekliyor.

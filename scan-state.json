@@ -1,6 +1,6 @@
 {
   "channel": "https://www.youtube.com/@HTalksYoutube/streams",
-  "checkedAt": "2026-12-13",
+  "checkedAt": "2026-12-14",
   "reviewedVideoIds": [
     "j0hVDT5a_No",
     "OnSYvfOJBHk",
@@ -41,11 +41,26 @@
     "QcKFjpXIh-c",
     "z8dj7jvsjww"
   ],
-  "pending": [],
+  "pending": [
+    {
+      "videoId": "LZTuYqhN_Og",
+      "title": "Fenerbahçe-Trabzonspor | Maç Önü Değerlendirmesi",
+      "url": "https://www.youtube.com/watch?v=LZTuYqhN_Og",
+      "reason": "Türkçe altyazı listeleniyor ancak metin alınamadı. Tarayıcı bağlantısı sağlandığında konuşma metni panelinden tekrar kontrol et.",
+      "lastAttemptAt": "2026-12-14"
+    },
+    {
+      "videoId": "X6Ujx7yd-Zg",
+      "title": "Fenerbahçe-Trabzonspor | Maç Sonu Değerlendirmesi",
+      "url": "https://www.youtube.com/watch?v=X6Ujx7yd-Zg",
+      "reason": "Türkçe altyazı listeleniyor ancak metin alınamadı. Tarayıcı bağlantısı sağlandığında konuşma metni panelinden tekrar kontrol et.",
+      "lastAttemptAt": "2026-12-14"
+    }
+  ],
   "lastCheckResult": {
-    "latestVideoId": "z8dj7jvsjww",
-    "newVideos": 1,
-    "pendingVideos": 0,
+    "latestVideoId": "X6Ujx7yd-Zg",
+    "newVideos": 2,
+    "pendingVideos": 2,
     "addedPlates": []
   }
 }
