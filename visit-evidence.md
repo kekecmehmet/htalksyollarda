@@ -170,3 +170,7 @@ YouTube’un konuşma metni panelinden beş yayının da kapanışına kadar ula
 ## 14 Aralık 2026 otomatik kontrolü
 
 Fenerbahçe–Trabzonspor maç önü (`LZTuYqhN_Og`) ve maç sonu (`X6Ujx7yd-Zg`) yayınları yeni. Her ikisinde Türkçe altyazı listelendi ancak altyazı bağlantıları boş yanıt verdi. YouTube konuşma metni isteği HTTP 400 döndürdü. Bağlı tarayıcı bulunmadığından panel açılamadı. İki yayın da bağlam incelemesi için bekliyor.
+
+## 15 Aralık 2026 otomatik kontrolü
+
+Gaziantep FK–Beşiktaş maç sonu (`4DjZgSHZI0k`) yayını eklendi. Bekleyen Fenerbahçe–Trabzonspor maç önü (`LZTuYqhN_Og`) ve maç sonu (`X6Ujx7yd-Zg`) yayınları yeniden kontrol edildi. Üçünde de YouTube oturum açılmasını istedi (`LOGIN_REQUIRED`). Metin istekleri HTTP 400 döndürdü ve bağlı tarayıcı yoktu. Üç yayın da inceleme bekliyor.
