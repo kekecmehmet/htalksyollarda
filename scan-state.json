@@ -39,35 +39,16 @@
     "S1MzEcMYaRU",
     "Mx5ifrt9WSE",
     "QcKFjpXIh-c",
-    "z8dj7jvsjww"
+    "z8dj7jvsjww",
+    "LZTuYqhN_Og",
+    "X6Ujx7yd-Zg",
+    "4DjZgSHZI0k"
   ],
-  "pending": [
-    {
-      "videoId": "LZTuYqhN_Og",
-      "title": "Fenerbahçe-Trabzonspor | Maç Önü Değerlendirmesi",
-      "url": "https://www.youtube.com/watch?v=LZTuYqhN_Og",
-      "reason": "YouTube oturum açılmasını istedi. Bağlı tarayıcı olmadığı için konuşma metni paneli kontrol edilemedi.",
-      "lastAttemptAt": "2026-12-15"
-    },
-    {
-      "videoId": "X6Ujx7yd-Zg",
-      "title": "Fenerbahçe-Trabzonspor | Maç Sonu Değerlendirmesi",
-      "url": "https://www.youtube.com/watch?v=X6Ujx7yd-Zg",
-      "reason": "YouTube oturum açılmasını istedi. Bağlı tarayıcı olmadığı için konuşma metni paneli kontrol edilemedi.",
-      "lastAttemptAt": "2026-12-15"
-    },
-    {
-      "videoId": "4DjZgSHZI0k",
-      "title": "Gaziantep FK-Beşiktaş | Maç Sonu Değerlendirmesi",
-      "url": "https://www.youtube.com/watch?v=4DjZgSHZI0k",
-      "reason": "YouTube oturum açılmasını istedi. Bağlı tarayıcı olmadığı için konuşma metni paneli kontrol edilemedi.",
-      "lastAttemptAt": "2026-12-15"
-    }
-  ],
+  "pending": [],
   "lastCheckResult": {
     "latestVideoId": "4DjZgSHZI0k",
     "newVideos": 1,
-    "pendingVideos": 3,
+    "pendingVideos": 0,
     "addedPlates": []
   }
 }

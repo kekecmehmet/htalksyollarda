@@ -174,3 +174,11 @@ Fenerbahçe–Trabzonspor maç önü (`LZTuYqhN_Og`) ve maç sonu (`X6Ujx7yd-Zg`
 ## 15 Aralık 2026 otomatik kontrolü
 
 Gaziantep FK–Beşiktaş maç sonu (`4DjZgSHZI0k`) yayını eklendi. Bekleyen Fenerbahçe–Trabzonspor maç önü (`LZTuYqhN_Og`) ve maç sonu (`X6Ujx7yd-Zg`) yayınları yeniden kontrol edildi. Üçünde de YouTube oturum açılmasını istedi (`LOGIN_REQUIRED`). Metin istekleri HTTP 400 döndürdü ve bağlı tarayıcı yoktu. Üç yayın da inceleme bekliyor.
+
+## 15 Aralık 2026 ikinci kontrolü
+
+YouTube konuşma metni panelinden üç yayının da açılıştan kapanışa kadar olan satırları incelendi. Satır başlangıçları arasındaki en uzun süre 27 saniyeydi. Yeni sanal şehir gezisi doğrulanmadı.
+
+- Fenerbahçe–Trabzonspor maç önü (`LZTuYqhN_Og`, 0:12–1:17:41). 1:13:44’te Ghezzal’ın penaltısı konuşuldu. Yayın skor tahminleriyle kapandı.
+- Fenerbahçe–Trabzonspor maç sonu (`X6Ujx7yd-Zg`, 0:08–1:54:13). 54:29–56:59 arasındaki sokak ifadeleri basketbol videolarıyla ilgiliydi. Kapanışta Gaziantep deplasmanı için maç sonu yayını duyuruldu.
+- Gaziantep FK–Beşiktaş (`4DjZgSHZI0k`, 0:02–1:55:43). Şehir turuna geçiş veya yer incelemesi bulunmadı. 1:55:23’te sonraki yayınlar duyuruldu.

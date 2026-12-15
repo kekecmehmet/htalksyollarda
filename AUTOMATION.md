@@ -2,6 +2,8 @@
 
 Bu proje Codex masaüstü uygulamasında, bu sohbeti her gün Türkiye saatiyle 09.00'da sürdüren bir zamanlanmış görevle kontrol edilir. GitHub Actions işi değildir; bilgisayarın ve uygulamanın açık, proje klasörünün erişilebilir olması gerekir. GitHub'a yazma yetkisi veya tarayıcı oturumu kaybolursa yayınlama bekler ve kullanıcıya bildirilir.
 
+Tarayıcı bağlantısını ve YouTube oturumunu ayrı kontrol et. Tarayıcı bağlı değilse bunu erişim sorunu olarak kaydet ve bekleyen yayınları sonraki kontrolde yeniden dene. Tarayıcı dışındaki bir isteğin `LOGIN_REQUIRED` yanıtı kullanıcının oturum durumunu göstermez. Yalnızca bağlı tarayıcıdaki YouTube sayfası metne erişmek için giriş istiyorsa kullanıcıdan giriş yapmasını iste.
+
 ## Her kontrolde
 
 1. Uzak `main` dalını kontrol et; kullanıcının yerel değişikliklerini koru. `scan-state.json` dosyasını oku. Kanalın Canlı sekmesindeki yeni yayınları ve `pending` listesini incele.
