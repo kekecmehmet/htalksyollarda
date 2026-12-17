@@ -186,3 +186,7 @@ YouTube konuşma metni panelinden üç yayının da açılıştan kapanışa kad
 ## 16 Aralık 2026 otomatik kontrolü
 
 Canlı sekmesinde son yayın, 15 Aralık’ta incelenen Gaziantep FK–Beşiktaş maç sonu yayınıydı (`4DjZgSHZI0k`). Yeni veya inceleme bekleyen yayın yoktu.
+
+## 17 Aralık 2026 otomatik kontrolü
+
+Canlı sekmesindeki en son yayın hâlâ Gaziantep FK–Beşiktaş maç sonu değerlendirmesi (`4DjZgSHZI0k`). Yeni yayın yok ve bekleyenler listesi boş.
