@@ -190,3 +190,7 @@ Canlı sekmesinde son yayın, 15 Aralık’ta incelenen Gaziantep FK–Beşikta�
 ## 17 Aralık 2026 otomatik kontrolü
 
 Canlı sekmesindeki en son yayın hâlâ Gaziantep FK–Beşiktaş maç sonu değerlendirmesi (`4DjZgSHZI0k`). Yeni yayın yok ve bekleyenler listesi boş.
+
+## 18 Aralık 2026 otomatik kontrolü
+
+Canlı sekmesinde 15 Aralık’ta incelenen Gaziantep FK–Beşiktaş yayınından (`4DjZgSHZI0k`) sonra yeni yayın görünmedi. Bekleyen yayın yoktu.
