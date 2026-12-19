@@ -194,3 +194,8 @@ Canlı sekmesindeki en son yayın hâlâ Gaziantep FK–Beşiktaş maç sonu de�
 ## 18 Aralık 2026 otomatik kontrolü
 
 Canlı sekmesinde 15 Aralık’ta incelenen Gaziantep FK–Beşiktaş yayınından (`4DjZgSHZI0k`) sonra yeni yayın görünmedi. Bekleyen yayın yoktu.
+
+## 19 Aralık 2026 otomatik kontrolü
+
+- Kasımpaşa–Fenerbahçe (`n_oIAaLKtHQ`) konuşma metni panelinde 0:02–1:56:22 arasındaki 1.078 satır tarandı. Yayın 1:56:29 sürdü ve satır başlangıçları arasındaki en uzun süre 18 saniyeydi. 57:25’te Cennet Mahallesi bir oyun sırasında anıldı. 1:03:08’de restoranların yer aldığı lezzet haritası tanıtıldı. 1:46:03’te sokak ifadesi boy tahminiyle ilgiliydi. Sanal şehir gezisi doğrulanmadı.
+- Galatasaray–Alanyaspor (`luSMuxDpXP4`) kontrol sırasında 72 dakikadır canlıydı. Açıklamada transkript seçeneği yoktu ve iki altyazı denemesi de zaman aşımına uğradı. Yayın bitiminden sonra incelenmek üzere bekleyenlere eklendi.

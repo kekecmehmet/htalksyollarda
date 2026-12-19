@@ -1,6 +1,6 @@
 {
   "channel": "https://www.youtube.com/@HTalksYoutube/streams",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "reviewedVideoIds": [
     "j0hVDT5a_No",
     "OnSYvfOJBHk",
@@ -42,13 +42,22 @@
     "z8dj7jvsjww",
     "LZTuYqhN_Og",
     "X6Ujx7yd-Zg",
-    "4DjZgSHZI0k"
+    "4DjZgSHZI0k",
+    "n_oIAaLKtHQ"
   ],
-  "pending": [],
+  "pending": [
+    {
+      "videoId": "luSMuxDpXP4",
+      "title": "Galatasaray-Alanyaspor | Maç Sonu Değerlendirmesi",
+      "url": "https://www.youtube.com/watch?v=luSMuxDpXP4",
+      "reason": "Canlı yayın devam ediyor. Tam konuşma metni yayın bittikten sonra kontrol edilecek.",
+      "lastAttemptAt": "2026-12-19"
+    }
+  ],
   "lastCheckResult": {
-    "latestVideoId": "4DjZgSHZI0k",
-    "newVideos": 0,
-    "pendingVideos": 0,
+    "latestVideoId": "luSMuxDpXP4",
+    "newVideos": 2,
+    "pendingVideos": 1,
     "addedPlates": []
   }
 }
