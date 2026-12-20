@@ -199,3 +199,7 @@ Canlı sekmesinde 15 Aralık’ta incelenen Gaziantep FK–Beşiktaş yayınınd
 
 - Kasımpaşa–Fenerbahçe (`n_oIAaLKtHQ`) konuşma metni panelinde 0:02–1:56:22 arasındaki 1.078 satır tarandı. Yayın 1:56:29 sürdü ve satır başlangıçları arasındaki en uzun süre 18 saniyeydi. 57:25’te Cennet Mahallesi bir oyun sırasında anıldı. 1:03:08’de restoranların yer aldığı lezzet haritası tanıtıldı. 1:46:03’te sokak ifadesi boy tahminiyle ilgiliydi. Sanal şehir gezisi doğrulanmadı.
 - Galatasaray–Alanyaspor (`luSMuxDpXP4`) kontrol sırasında 72 dakikadır canlıydı. Açıklamada transkript seçeneği yoktu ve iki altyazı denemesi de zaman aşımına uğradı. Yayın bitiminden sonra incelenmek üzere bekleyenlere eklendi.
+
+## 20 Aralık 2026 otomatik kontrolü
+
+Yeni yayın yoktu. Galatasaray–Alanyaspor (`luSMuxDpXP4`) yayını 1:48:18 süren bir kayıt olarak listelendi. Türkçe altyazı için iki istek boş yanıt verdi, konuşma metni isteği HTTP 400 döndürdü. Bağlı tarayıcı bulunamadığından panel açılamadı. Yayın bağlam incelemesi için bekliyor.
