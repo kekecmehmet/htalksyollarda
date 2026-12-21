@@ -203,3 +203,7 @@ Canlı sekmesinde 15 Aralık’ta incelenen Gaziantep FK–Beşiktaş yayınınd
 ## 20 Aralık 2026 otomatik kontrolü
 
 Yeni yayın yoktu. Galatasaray–Alanyaspor (`luSMuxDpXP4`) yayını 1:48:18 süren bir kayıt olarak listelendi. Türkçe altyazı için iki istek boş yanıt verdi, konuşma metni isteği HTTP 400 döndürdü. Bağlı tarayıcı bulunamadığından panel açılamadı. Yayın bağlam incelemesi için bekliyor.
+
+## 21 Aralık 2026 otomatik kontrolü
+
+Yeni Beşiktaş–Ç. Rizespor (`ius7Ic-co8A`, 2:01:51) ve bekleyen Galatasaray–Alanyaspor (`luSMuxDpXP4`, 1:48:18) yayınları için Türkçe altyazı istekleri boş yanıt verdi. İki konuşma metni isteği de HTTP 400 hatasıyla sonuçlandı. Bağlı tarayıcı bulunamadığından panel açılamadı. İki yayın da bağlam incelemesi için bekliyor.
