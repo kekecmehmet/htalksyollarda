@@ -211,3 +211,7 @@ Yeni Beşiktaş–Ç. Rizespor (`ius7Ic-co8A`, 2:01:51) ve bekleyen Galatasaray�
 ## 22 Aralık 2026 otomatik kontrolü
 
 Yeni yayın bulunmadı. Galatasaray–Alanyaspor (`luSMuxDpXP4`) ve Beşiktaş–Ç. Rizespor (`ius7Ic-co8A`) için Türkçe altyazı yanıtları yine boştu. Konuşma metni istekleri HTTP 400 döndürdü. Bağlı tarayıcı olmadığı için panel incelenemedi. İki yayın da bekleyenlerde kaldı.
+
+## 23 Aralık 2026 otomatik kontrolü
+
+Yeni yayın yoktu. Galatasaray–Alanyaspor (`luSMuxDpXP4`) ve Beşiktaş–Ç. Rizespor (`ius7Ic-co8A`) için Türkçe altyazı istekleri boş döndü. Konuşma metni istekleri HTTP 400 hatası verdi. 20 Aralık’tan beri dört kontrolde de tarayıcı bağlantısı kurulamadı. İki yayın da incelenmeyi bekliyor.
