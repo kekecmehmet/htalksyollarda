@@ -1,0 +1,298 @@
+{
+  "01": [
+    54,
+    "Adana Demir Spor Kulübü"
+  ],
+  "02": [
+    3055,
+    "Kahta 02 Spor Kulübü"
+  ],
+  "03": [
+    5112,
+    "1923 Afyonkarahisar Spor Kulübü"
+  ],
+  "04": [
+    2427,
+    "Ağrı 1970 Spor Kulübü"
+  ],
+  "05": [
+    3206,
+    "Amasyaspor Futbol Kulübü"
+  ],
+  "06": [
+    1318,
+    "MKE Ankaragücü"
+  ],
+  "07": [
+    1433,
+    "Antalya Spor Kulübü"
+  ],
+  "08": [
+    177,
+    "Artvin Hopa Spor Kulübü"
+  ],
+  "09": [
+    3476,
+    "Aydın BŞB Spor Kulübü"
+  ],
+  "10": [
+    107,
+    "Balıkesir Spor Kulübü"
+  ],
+  "11": [
+    5192,
+    "Osmaneli Spor Kulübü"
+  ],
+  "12": [
+    1346,
+    "12 Bingöl Spor Kulübü"
+  ],
+  "13": [
+    5095,
+    "Bitlis 1916 Futbol Spor Kulübü"
+  ],
+  "14": [
+    26,
+    "Bolu Spor Kulübü"
+  ],
+  "16": [
+    12,
+    "Bursa Spor Kulübü"
+  ],
+  "17": [
+    4888,
+    "Çanakkale Spor Kulübü"
+  ],
+  "18": [
+    1327,
+    "Çankırı Futbol Kulübü"
+  ],
+  "19": [
+    2967,
+    "Çorum Futbol Kulübü"
+  ],
+  "20": [
+    4600,
+    "Denizli İdman Yurdu 1959 Spor Kulübü"
+  ],
+  "21": [
+    1434,
+    "Amed Sportif Faaliyetler"
+  ],
+  "22": [
+    6,
+    "Edirne Spor Kulübü"
+  ],
+  "24": [
+    1281,
+    "Erzincan Spor Kulübü"
+  ],
+  "26": [
+    14,
+    "Eskişehir Spor Kulübü"
+  ],
+  "27": [
+    2216,
+    "Gaziantep Futbol Kulübü"
+  ],
+  "28": [
+    1260,
+    "Giresun Spor Kulübü"
+  ],
+  "30": [
+    2549,
+    "Hakkari Zap Spor Kulübü"
+  ],
+  "31": [
+    141,
+    "Hatay Spor Kulübü"
+  ],
+  "32": [
+    3687,
+    "Isparta 32 Spor Kulübü "
+  ],
+  "33": [
+    2998,
+    "Yeni Mersin İdman Yurdu A.Ş."
+  ],
+  "34": [
+    16,
+    "Galatasaray A.Ş."
+  ],
+  "35": [
+    109,
+    "Göztepe A.Ş."
+  ],
+  "36": [
+    1979,
+    "Kars 36 Spor Kulübü"
+  ],
+  "37": [
+    3369,
+    "GMG Kastamonu Spor Kulübü"
+  ],
+  "39": [
+    762,
+    "Kırklareli Spor Kulübü"
+  ],
+  "40": [
+    3846,
+    "Kırşehir Futbol Kulübü"
+  ],
+  "41": [
+    1316,
+    "Kocaeli Spor Kulübü"
+  ],
+  "42": [
+    23,
+    "Konya Spor Kulübü"
+  ],
+  "43": [
+    205,
+    "Kütahya Spor Futbol"
+  ],
+  "45": [
+    2969,
+    "Manisa Futbol Kulübü"
+  ],
+  "46": [
+    3370,
+    "Kahramanmaraş Spor Kulübü"
+  ],
+  "47": [
+    3607,
+    "Mardin 1969 Spor Kulübü"
+  ],
+  "48": [
+    207,
+    "Muğla Spor Kulübü"
+  ],
+  "49": [
+    2397,
+    "Muş Spor Kulübü"
+  ],
+  "50": [
+    5234,
+    "Nevşehir Kapadokyagücü Sportif Faaliyetler"
+  ],
+  "51": [
+    1301,
+    "Niğde Belediyesi Spor Kulübü"
+  ],
+  "52": [
+    1232,
+    "Orduspor 1967 A.Ş."
+  ],
+  "53": [
+    40,
+    "Çaykur Rizespor A.Ş."
+  ],
+  "54": [
+    41,
+    "Sakaryaspor A.Ş."
+  ],
+  "55": [
+    1274,
+    "Samsun Spor Kulübü"
+  ],
+  "56": [
+    4988,
+    "Siirt Futbol Spor Kulübü"
+  ],
+  "57": [
+    3993,
+    "Sinop Spor Kulübü"
+  ],
+  "58": [
+    24,
+    "Sivas Spor Kulübü"
+  ],
+  "59": [
+    222,
+    "Tekirdağ Spor Kulübü"
+  ],
+  "60": [
+    3746,
+    "Tokat Belediye Spor Kulübü"
+  ],
+  "61": [
+    25,
+    "Trabzonspor A.Ş."
+  ],
+  "62": [
+    1416,
+    "Dersim Spor Kulübü"
+  ],
+  "63": [
+    94,
+    "Şanlıurfa Spor Kulübü"
+  ],
+  "64": [
+    1410,
+    "Uşakspor A.Ş"
+  ],
+  "65": [
+    3034,
+    "Vanspor Futbol Kulübü"
+  ],
+  "66": [
+    3428,
+    "Yozgat Belediyesi Bozok Spor Kulübü "
+  ],
+  "67": [
+    235,
+    "Zonguldak Spor Futbol Kulübü"
+  ],
+  "68": [
+    2314,
+    "68 Aksaray Belediye Spor Kulübü "
+  ],
+  "69": [
+    474,
+    "Bayburt Spor Kulübü"
+  ],
+  "70": [
+    1408,
+    "Karaman Futbol Kulübü"
+  ],
+  "71": [
+    2423,
+    "Kırıkkale FK Spor Kulübü"
+  ],
+  "72": [
+    137,
+    "Batman Petrolspor A.Ş."
+  ],
+  "73": [
+    3212,
+    "Cizre Belediye Spor Kulübü"
+  ],
+  "75": [
+    2420,
+    "Serhat Ardahan Spor Kulübü"
+  ],
+  "76": [
+    3608,
+    "Iğdır Futbol Kulübü"
+  ],
+  "77": [
+    1417,
+    "Yalova FK 77 Spor Kulübü"
+  ],
+  "78": [
+    3779,
+    "Karabük İdman Yurdu Futbol Kulübü"
+  ],
+  "79": [
+    142,
+    "Kilis 1984 A.Ş."
+  ],
+  "80": [
+    1407,
+    "Osmaniyespor Futbol Kulübü"
+  ],
+  "81": [
+    117,
+    "Düzce Spor Kulübü"
+  ]
+}
