@@ -53,5 +53,14 @@
     "newVideos": 0,
     "pendingVideos": 0,
     "addedPlates": []
-  }
+  },
+  "streamOrder": [
+    "IdGRH3lRC0I",
+    "4Y_7Duhlb-E",
+    "1Ihmb-ozYjU",
+    "sgVpEd48qqo",
+    "6GaktqZRLEc",
+    "krXfJG3Hafs"
+  ],
+  "cloudReady": true
 }
