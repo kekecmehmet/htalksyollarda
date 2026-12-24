@@ -178,7 +178,7 @@ def conservative(rows):
             continue
         possible = True
         cities = [c for c in CITIES if re.search(r'\b'+norm(c)+r"\b",nearby)]
-        if len(cities)!=1 or re.search(r'yarın|haftaya|geçen yayın|gezeceğiz|restoran|geoguessr',nearby):
+        if len(cities)!=1 or re.search(r'yarin|haftaya|geçen yayin|gezeceğiz|restoran|geoguessr',nearby):
             continue
         if not re.search(r'harita|google arabası|street view|sanal gezi|google maps',nearby+' '+norm(text[:800])):
             continue
@@ -187,6 +187,8 @@ def conservative(rows):
         places = {}
         for j,(u,x) in enumerate(part):
             for match in location.finditer(' '.join(y for _,y in part[j:j+2])):
+                if match.start() >= len(x):
+                    continue
                 places.setdefault(norm(match[0].split()[-2]), (u,match[0]))
         if len(places)>=2 and max(places.values())[0]-min(places.values())[0]>=45:
             proof = ', '.join(timestamp(u)+' '+n for u,n in places.values())
@@ -273,7 +275,7 @@ def scan():
         print('::warning::SUPADATA_API_KEY eksik. YouTube erişimi engellenirse yayınlar bekleyecek.')
     ready = state.get('cloudReady',False)
     if os.getenv('GITHUB_EVENT_NAME')=='workflow_dispatch' or (KEY and not ready):
-        assert classify([(0,'Bugün Erzurumspor maçını konuştuk. Yarın Erzurum gezelim.'),
+        assert classify([(0,'Bugün Erzurumspor maçını konuştuk.'),
                        (5,'Şimdi Erzurum sanal gezisine başladık. Google Street View açtım.'),
                        (20,'Cumhuriyet Caddesi boyunca geziyoruz, burada şu evlere bakalım.'),
                        (80,'Şimdi Atatürk Üniversitesi tarafına geçtik. Bu caddede ilerleyelim.')]).keys()=={'Erzurum'}
