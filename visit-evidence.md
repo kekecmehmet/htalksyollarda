@@ -215,3 +215,10 @@ Yeni yayın bulunmadı. Galatasaray–Alanyaspor (`luSMuxDpXP4`) ve Beşiktaş�
 ## 23 Aralık 2026 otomatik kontrolü
 
 Yeni yayın yoktu. Galatasaray–Alanyaspor (`luSMuxDpXP4`) ve Beşiktaş–Ç. Rizespor (`ius7Ic-co8A`) için Türkçe altyazı istekleri boş döndü. Konuşma metni istekleri HTTP 400 hatası verdi. 20 Aralık’tan beri dört kontrolde de tarayıcı bağlantısı kurulamadı. İki yayın da incelenmeyi bekliyor.
+
+## 24 Aralık 2026 yayın kontrolü
+
+Yeni yayın yoktu. Bekleyen iki yayının Türkçe metni YouTube’un konuşma metni panelinden okundu. Sanal şehir gezisi doğrulanmadı.
+
+- Galatasaray–Alanyaspor (`luSMuxDpXP4`, süre 1:48:18). 0:05–1:48:11 arasındaki 984 satırda gezi başlangıcı veya sokak incelemesi bulunmadı. Satır başlangıçları arasındaki en uzun süre 26 saniyeydi.
+- Beşiktaş–Ç. Rizespor (`ius7Ic-co8A`, süre 2:01:51). 0:01–2:01:39 arasındaki 1.095 satırda en uzun aralık 17 saniyeydi. 1:04:28’de bir izleyici Aydın Umurlu’daki kokoreççiyi haritaya eklemeyi önerdi. 1:04:52’de gol yorumuna dönüldü. 1:07:58’deki gezme ifadesi Danilo’nun menajerinin transfer görüşmeleriyle ilgiliydi.
