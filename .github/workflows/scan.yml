@@ -43,7 +43,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if ! python cloud_scan.py --live || [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+          if ! python cloud_scan.py --live; then
             gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
             for i in {1..15}; do
               sleep 12

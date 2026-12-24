@@ -1,8 +1,10 @@
 # Yayın kontrolü
 
-Bu proje Codex masaüstü uygulamasında, bu sohbeti her gün Türkiye saatiyle 09.00'da sürdüren bir zamanlanmış görevle kontrol edilir. GitHub Actions işi değildir; bilgisayarın ve uygulamanın açık, proje klasörünün erişilebilir olması gerekir.
+GitHub Actions her gün 06.00 UTC (Türkiye saatiyle 09.00) civarında çalışır. Bilgisayar ve Codex kapalı olabilir. Elle deneme için Actions → HTalks yayın kontrolü → Run workflow.
 
-Tarayıcı ve YouTube oturumu gerekmez. GitHub yazma yetkisi kaybolursa yerel kayıtları koru ve kullanıcıya bildir.
+GitHub sunucularından doğrudan altyazı istekleri engellenebilir. [Supadata](https://dash.supadata.ai/) anahtarını [Actions secret](https://github.com/kekecmehmet/htalksyollarda/settings/secrets/actions/new) olarak SUPADATA_API_KEY adıyla kaydet. Anahtarı dosyaya yazma. Yalnızca mevcut Türkçe altyazı istenir. Servis kotası geçerlidir. İlgili metin bölümleri GitHub Models'a gönderilir. Tam metin kaydedilmez. Yeni armalar için clubs.json içindeki FutbolLogo seçimleri kullanılır. Eşleşme veya kanıt yetersizse yayın bekler.
+
+Masaüstü görevi önce git fetch origin main ile uzak durumu kontrol etsin. Çalışma ağacı temizse git merge --ff-only origin/main ile güncellesin. Yerel çalışmayı asla ezme. Uzak scan-state.json içinde cloudReady true ve son zamanlanmış GitHub kontrolü başarılıysa sessizce çık. Aksi halde aşağıdaki yedek kontrolü uygula. Bekleyenlerin gerçek sırasını streamOrder içinde koru.
 
 ## Yerel kurulum
 

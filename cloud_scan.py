@@ -162,6 +162,48 @@ def review(rows):
     return found
 
 
+def conservative(rows):
+    """When inference is unavailable require a map start and sustained navigation."""
+    starts = re.compile(r'harita|street view|google maps|sanal gezi|gezmeye başlad|geziyoruz|google arabası',re.I)
+    location = re.compile(r"\b(?:[A-ZÇĞİÖŞÜ][a-zçğıöşü]+ ){1,2}(?:[Cc]addesi|[Mm]ahallesi|[Ss]okağı|[Üü]niversitesi|[Kk]öyü|[Mm]eydanı|[Bb]ulvarı)")
+    found = {}
+    possible = False
+    for i,(t,s) in enumerate(rows):
+        if not starts.search(s):
+            continue
+        nearby = norm(' '.join(x for u,x in rows[max(0,i-20):i+12] if abs(u-t)<45))
+        part = [(u,x) for u,x in rows[i:i+450] if u-t<600]
+        text = ' '.join(x for _,x in part)
+        if not re.search(r'cadde|mahalle|sokak|geziyoruz|köyü|street view',text,re.I):
+            continue
+        possible = True
+        cities = [c for c in CITIES if re.search(r'\b'+norm(c)+r"\b",nearby)]
+        if len(cities)!=1 or re.search(r'yarın|haftaya|geçen yayın|gezeceğiz|restoran|geoguessr',nearby):
+            continue
+        if not re.search(r'harita|google arabası|street view|sanal gezi|google maps',nearby+' '+norm(text[:800])):
+            continue
+        if len(re.findall(r'burada|şurada|bakalım|ilerleyelim|geziyoruz|geçtik|dönelim|gidelim',text,re.I))<3:
+            continue
+        places = {}
+        for j,(u,x) in enumerate(part):
+            for match in location.finditer(' '.join(y for _,y in part[j:j+2])):
+                places.setdefault(norm(match[0].split()[-2]), (u,match[0]))
+        if len(places)>=2 and max(places.values())[0]-min(places.values())[0]>=45:
+            proof = ', '.join(timestamp(u)+' '+n for u,n in places.values())
+            found.setdefault(cities[0],(t,proof))
+    if not found and (possible or any(re.search('şehir turu|gezmeye başlad|sanal gezi|geziyoruz',s,re.I) for _,s in rows)):
+        raise ValueError('Gezi kanıtı belirsiz')
+    return found
+
+
+def classify(rows):
+    try:
+        return review(rows)
+    except (requests.RequestException, json.JSONDecodeError, KeyError, TypeError) as exc:
+        print('::warning::Model yanıtı kullanılamadı. Yedek kontrol',type(exc).__name__)
+        return conservative(rows)
+
+
 def club(plate):
     number, team = json.loads(Path('clubs.json').read_text())[plate]
     page = f'https://www.futbollogo.com/takim.php?id={number}'
@@ -231,16 +273,21 @@ def scan():
         print('::warning::SUPADATA_API_KEY eksik. YouTube erişimi engellenirse yayınlar bekleyecek.')
     ready = state.get('cloudReady',False)
     if os.getenv('GITHUB_EVENT_NAME')=='workflow_dispatch' or (KEY and not ready):
-        assert review([(0,'Bugün Erzurumspor maçını konuştuk. Yarın Erzurum gezelim.'),
+        assert classify([(0,'Bugün Erzurumspor maçını konuştuk. Yarın Erzurum gezelim.'),
                        (5,'Şimdi Erzurum sanal gezisine başladık. Google Street View açtım.'),
-                       (20,'Horasan sokaklarında geziyoruz, şu evlere bakın.'),
-                       (80,'Şimdi Palandöken tarafına geçtik. Bu caddede ilerleyelim.')]).keys()=={'Erzurum'}
-        assert not review([(0,'Aydın maçını izledim. Haftaya Aydın gezelim.'),
+                       (20,'Cumhuriyet Caddesi boyunca geziyoruz, burada şu evlere bakalım.'),
+                       (80,'Şimdi Atatürk Üniversitesi tarafına geçtik. Bu caddede ilerleyelim.')]).keys()=={'Erzurum'}
+        assert not classify([(0,'Aydın maçını izledim. Haftaya Aydın gezelim.'),
                            (25,'Umurlu restoran adresine haritadan baktım.')])
-        print('model smoke tests OK')
+        print('scan: classifier tests OK')
         if KEY and not ready:
-            captions('krXfJG3Hafs',7834)
-            ready = True
+            try:
+                test_rows = captions('krXfJG3Hafs',7834)
+                ready = 'Erzurum' in classify(test_rows)
+            except Exception as exc:
+                print('::warning::Erzurum kontrolü',type(exc).__name__)
+            if not ready:
+                Path('.scan-error').touch()
     if not pending and ready == state.get('cloudReady',False):
         return
     order = state.get('streamOrder',[])
@@ -260,7 +307,7 @@ def scan():
             continue
         try:
             rows = captions(vid,item.get('duration') or duration(vid))
-            found = review(rows)
+            found = classify(rows)
             if found:
                 record(vid,found,order)
                 added.extend(CITIES[c] for c in found)

@@ -26,4 +26,4 @@ Hazırlayan: https://kekecmehmet.github.io
 
 ## Otomatik kontrol
 
-Codex masaüstü görevi her gün 09.00 (Europe/Istanbul) yayın altyazılarını kontrol eder. Bilgisayar ve Codex açık olmalıdır. Türkçe altyazılar tarayıcı açmadan önce youtube-transcript-api ile, gerekirse yt-dlp ile alınır. Alınamayan yayınlar sonraki kontrolde yeniden denenir. İşleyiş: [AUTOMATION.md](AUTOMATION.md); inceleme durumu: [scan-state.json](scan-state.json).
+GitHub Actions her gün Türkiye saatiyle 09.00 civarında yeni ve bekleyen yayınları tarar. [Kurulum ve yedek kontrol](AUTOMATION.md) · [Tarama durumu](scan-state.json)
