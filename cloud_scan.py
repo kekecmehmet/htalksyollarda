@@ -98,12 +98,16 @@ Gezi yoksa visits boş. Gerçek sanal tur belirtisi var ama kanıt eksikse uncer
 
 def model(text):
     r = requests.post('https://models.github.ai/inference/chat/completions',
-        headers={'Authorization':'Bearer '+os.environ['MODELS_TOKEN']}, timeout=90,
+        headers={'Authorization':'Bearer '+os.environ['MODELS_TOKEN'], 'Accept':'application/vnd.github+json', 'X-GitHub-Api-Version':'2022-11-28'}, timeout=90,
         json={'model':'openai/gpt-4.1-mini','temperature':0,
               'response_format':{'type':'json_object'},
               'messages':[{'role':'system','content':PROMPT},{'role':'user','content':text}]})
     r.raise_for_status()
-    return json.loads(r.json()['choices'][0]['message']['content'])
+    print('model response', r.status_code, r.headers.get('Content-Type'), len(r.content))
+    result = r.json()
+    if 'choices' in result:
+        return json.loads(result['choices'][0]['message']['content'])
+    return result
 
 
 def norm(s):
